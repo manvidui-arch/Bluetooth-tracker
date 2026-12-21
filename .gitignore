@@ -1,0 +1,12 @@
+# Keep local credentials and generated tracker material out of version control
+.env
+.env.*
+*.keys
+*.pem
+*.p12
+*.key
+MyTracker*
+*.bin
+*.log
+__pycache__/
+.venv/
